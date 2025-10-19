@@ -3,11 +3,16 @@ plugins {
 	kotlin("plugin.spring") version "2.2.20"
 	id("org.springframework.boot") version "4.0.0-M3"
 	id("io.spring.dependency-management") version "1.1.7"
+    application
 }
 
 group = "net.tmpa.a2a"
 version = "0.0.1-SNAPSHOT"
 description = "Spring Boot A2A server"
+
+application {
+    mainClass.set("net.tmpa.a2a.hello.HelloApplicationKt")
+}
 
 java {
 	toolchain {
